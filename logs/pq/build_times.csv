@@ -1,0 +1,2 @@
+dataset,method,build_seconds,index_size_mb
+SIFT10k,PQ(IVF-PQ),0.9062276659969939,0.424372

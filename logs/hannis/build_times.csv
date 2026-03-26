@@ -1,0 +1,2 @@
+dataset,method,build_seconds,cluster_seconds,percluster_hnsw_seconds,index_size_mb_total
+SIFT10k,HANNIS-basic,0.3557476679998217,0.0906212090048939,0.2651264589949278,6.60524

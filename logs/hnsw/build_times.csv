@@ -1,0 +1,2 @@
+dataset,method,build_seconds,index_size_mb
+SIFT10k,HNSWlib,0.18380120801157318,6.609328
